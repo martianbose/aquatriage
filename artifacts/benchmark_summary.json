@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "windows": 20,
+  "config_path": "configs/thresholds.yaml",
+  "config_sha256": "90a649e16bcb1c54ab4105b01100bfbd5849ba978f9606484de1f63e00bf9f47",
+  "status": "ok"
+}
